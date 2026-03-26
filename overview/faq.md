@@ -63,3 +63,8 @@ I'm still testing this, but as of now, it doesn't seem necessary, but I personal
 When I first did the method, I kept mine on 24/7 because I always had no luck after turning off my iPhone, my number would always deregister from iMessage, but it never did that with this method **(\~3 months in, even with the iPhone off).**
 
 </details>
+
+<details>
+<summary>What is this site?</summary>
+The original content of this website was deleted due to an expired domain. However, because we believe the community information on this site is valuable, we rescued both the domain and the content so visitors could access the information at the original addresses. Original content source: https://github.com/caronc/apprise-api
+</details>
